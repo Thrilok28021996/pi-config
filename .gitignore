@@ -1,0 +1,31 @@
+# One repo rooted at ~/.pi; agent/ is a plain subdirectory (its .git was
+# removed on purpose — never re-create it here, or the embedded-repo
+# warning and empty-dir clone trap return).
+
+# Credentials — never version, no exceptions
+agent/auth.json
+
+# Private session transcripts
+agent/sessions/
+
+# Regenerable model catalog cache
+agent/models-store.json
+
+# Downloaded binaries
+agent/bin/
+
+# OS noise — matches at any depth
+.DS_Store
+
+# Python artifacts from factory-gate and skill scripts — any depth
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Kept versionable on purpose:
+#   agent/AGENTS.md     — the factory router
+#   agent/settings.json — model defaults (no credentials)
+#   agent/skills/       — the workflow, including factory-gate.py
+#   agent/plans/        — plans, ledgers, the founding document
+#   agent/research/     — research notes and ablation records
