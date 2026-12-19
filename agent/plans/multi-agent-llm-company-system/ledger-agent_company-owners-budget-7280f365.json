@@ -1,0 +1,34 @@
+[
+  {
+    "ts": "2026-12-18T23:18:01",
+    "commit": "88652e16c13e9008804227995ec4213ef01adbd9",
+    "phase": "tier",
+    "exit": null,
+    "value": "standard",
+    "note": "wave 2: persist metrics+cost, verification budget, phase owners"
+  },
+  {
+    "ts": "2026-12-18T23:19:47",
+    "commit": "32f4af0f14e3193bd727dbe224c162dd414c3228",
+    "phase": "prove",
+    "exit": 0,
+    "value": null,
+    "note": "322 passed live; ruff ratchet check in gate"
+  },
+  {
+    "ts": "2026-12-18T23:23:35",
+    "commit": "b6cebdf024aa5025a647d8384a5877861a2d176b",
+    "phase": "prove",
+    "exit": 0,
+    "value": null,
+    "note": "324 passed; review fixes"
+  },
+  {
+    "ts": "2026-12-18T23:23:35",
+    "commit": "b6cebdf024aa5025a647d8384a5877861a2d176b",
+    "phase": "verify",
+    "exit": 0,
+    "value": null,
+    "note": "1 hostile review pass: H1 fixed, M2/M3 fixed; residual L6-L11 disclosed; post-fix not re-reviewed"
+  }
+]
