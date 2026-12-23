@@ -1,0 +1,42 @@
+[
+  {
+    "ts": "2026-12-17T22:29:58",
+    "commit": "3b5325cdc899ad2951da3b91dd29e8e6749571b6",
+    "phase": "tier",
+    "exit": null,
+    "value": "standard",
+    "note": "company realism: kill decision, bounded rework, budget inversion, outcome metrics"
+  },
+  {
+    "ts": "2026-12-17T22:32:31",
+    "commit": "57034b0a6191ad4d2b5193050ac8cafd27ad3dfc",
+    "phase": "prove",
+    "exit": 0,
+    "value": null,
+    "note": "306 passed (296 + 10 new); ruff run on changed files"
+  },
+  {
+    "ts": "2026-12-17T22:41:03",
+    "commit": "1689cf24950523d7848edbcf844b2a6dda71d955",
+    "phase": "prove",
+    "exit": 0,
+    "value": null,
+    "note": "307 passed; fixes applied for critical/high review findings"
+  },
+  {
+    "ts": "2026-12-17T22:46:50",
+    "commit": "1dab63c1e26d2cc11fff7f914ed95f0a5121ac9a",
+    "phase": "prove",
+    "exit": 0,
+    "value": null,
+    "note": "309 passed live; round-2 fixes"
+  },
+  {
+    "ts": "2026-12-17T22:46:50",
+    "commit": "1dab63c1e26d2cc11fff7f914ed95f0a5121ac9a",
+    "phase": "verify",
+    "exit": 0,
+    "value": null,
+    "note": "2 hostile review passes; pass 1 found 10+ issues (critical ABANDON loop fixed), pass 2 found 6, round-2 fixes applied after pass 2; residual low: README still markets debate, gate is defense-in-depth"
+  }
+]

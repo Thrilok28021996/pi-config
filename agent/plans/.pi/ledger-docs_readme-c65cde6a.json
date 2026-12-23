@@ -1,0 +1,10 @@
+[
+  {
+    "ts": "2026-12-17T22:11:56",
+    "commit": "a31c298db8cb23e66149e642ca3b5e887d779a50",
+    "phase": "tier",
+    "exit": null,
+    "value": "trivial",
+    "note": "docs-only: README for the repo front door"
+  }
+]

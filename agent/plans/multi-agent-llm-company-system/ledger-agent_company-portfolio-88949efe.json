@@ -1,0 +1,10 @@
+[
+  {
+    "ts": "2026-12-19T15:37:37",
+    "commit": "90da0b97a9c1627f743b8b07381d54df60dda2da",
+    "phase": "tier",
+    "exit": null,
+    "value": "standard",
+    "note": "wave 3: portfolio decision, revert signals, verify-pass fixes, lock, pi housekeeping"
+  }
+]

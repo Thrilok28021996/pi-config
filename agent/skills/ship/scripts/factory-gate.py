@@ -5,6 +5,8 @@ Subcommands:
   tier [--declared T]   audit diff signals; compare with the declared tier
   record PHASE [...]    append a commit-bound phase entry to this branch's ledger
   ship                  full pre-PR gate
+  dora [--weeks N] [--json] [--record]
+                        DORA five-key workflow metrics (read-only)
 
 Design rule, learned the hard way: **the gate fails closed.** Any
 condition the gate cannot judge (no baseline, no linter, no tests, a
@@ -454,6 +456,15 @@ def cmd_record(args):
     return EXIT_PASS
 
 
+def cmd_dora(args):
+    try:
+        import dora  # sibling module; the script dir is on sys.path
+    except ImportError:
+        print("CANNOT JUDGE: dora.py missing next to factory-gate.py")
+        return EXIT_GAP
+    return dora.main(args)
+
+
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
@@ -468,6 +479,8 @@ def main():
         return cmd_record(args)
     if cmd == "ship":
         return cmd_ship(args)
+    if cmd == "dora":
+        return cmd_dora(args)
     print("unknown subcommand: %s" % cmd)
     print(__doc__)
     return EXIT_GAP
